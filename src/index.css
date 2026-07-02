@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nu-green: #00813a;
+  --color-nu-green-dark: #00512a;
+  --color-nu-gold: #c8922a;
+  --font-sans: "Segoe UI", system-ui, ui-sans-serif, sans-serif;
+
+  --animate-fade-in: fade-in 0.6s ease-out both;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #1a1a1a;
+  background: #ffffff;
+}
+
+.fade-in-section {
+  animation: fade-in 0.7s ease-out both;
+}
+
+.pattern-islamic-overlay {
+  background-image: radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 255, 255, 0.06) 0,
+      rgba(255, 255, 255, 0.06) 2px,
+      transparent 2px
+    ),
+    radial-gradient(
+      circle at 60% 60%,
+      rgba(255, 255, 255, 0.05) 0,
+      rgba(255, 255, 255, 0.05) 2px,
+      transparent 2px
+    );
+  background-size: 48px 48px, 64px 64px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f9fafb;
+}
+::-webkit-scrollbar-thumb {
+  background: #00813a;
+  border-radius: 8px;
+}
